@@ -1,0 +1,96 @@
+// Sassy
+
+
+.full-width {
+  width: 100%;
+  padding: 0;
+  max-width: 100%;
+}
+
+.banner-container {
+  box-shadow: 0 4px 2px -2px gray;
+  margin-bottom: 3em;
+}
+
+.auth-actions {
+  display: flex;
+
+  a, button {
+    padding: 2px 5px;
+    text-align: center;
+    border: 1px solid grey;
+    border-radius: 20px;
+
+    &:hover {
+      text-decoration: none;
+      box-shadow: rgb(204, 219, 232) 3px 3px 6px 0px inset, rgba(255, 255, 255, 0.5) -3px -3px 6px 1px inset;
+    }
+  }
+}
+
+.page-content-container {
+  max-width: 800px;
+  border: 1px solid grey;
+  border-radius: 20px;
+}
+
+.covid-img {
+  -webkit-animation: spin 4s linear infinite;
+  -moz-animation: spin 4s linear infinite;
+  animation: spin 4s linear infinite;
+  @-moz-keyframes spin {
+    100% {
+      -moz-transform: rotate(360deg);
+    }
+  }
+  @-webkit-keyframes spin {
+    100% {
+      -webkit-transform: rotate(360deg);
+    }
+  }
+  @keyframes spin {
+    100% {
+      -webkit-transform: rotate(360deg);
+      transform: rotate(360deg);
+    }
+  }
+}
+
+
+.footer {
+  background: #000;
+  padding: 30px 0px;
+  text-align: center;
+}
+
+.footer .row {
+  width: 100%;
+  margin: 1% 0%;
+  padding: 0.6% 0%;
+  color: gray;
+  font-size: 0.8em;
+}
+
+.footer .row a {
+  text-decoration: none;
+  color: gray;
+  transition: 0.5s;
+}
+
+.footer .row a:hover {
+  color: #fff;
+}
+
+.footer .row ul {
+  width: 100%;
+}
+
+.footer .row ul li {
+  display: inline-block;
+  margin: 0px 30px;
+}
+
+.footer .row a i {
+  font-size: 2em;
+  margin: 0% 1%;
+}
