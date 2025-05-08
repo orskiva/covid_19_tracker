@@ -24,13 +24,6 @@
 
 
   <div class="page-content-container">
-    <ul>
-      <li>page content 1</li>
-      <li>page content 2</li>
-      <li>page content 3</li>
-      <li>page content 4</li>
-      <li>page content 5</li>
-      <li>page content 6</li>
-    </ul>
+    <%= render partial: "partials/table", locals: { stats: @stats }  %>
   </div>
 </div>

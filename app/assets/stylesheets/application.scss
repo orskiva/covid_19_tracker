@@ -30,7 +30,7 @@
 
 .page-content-container {
   max-width: 800px;
-  border: 1px solid grey;
+  overflow: scroll;
   border-radius: 20px;
 }
 
@@ -93,4 +93,12 @@
 .footer .row a i {
   font-size: 2em;
   margin: 0% 1%;
+}
+
+.covid-stat-master-table {
+  font-size: 10px;
+  overflow: scroll;
+  th {
+    text-overflow: ellipsis;
+  }
 }

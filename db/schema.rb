@@ -10,7 +10,23 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.0].define(version: 2025_05_07_220225) do
+ActiveRecord::Schema[8.0].define(version: 2025_05_08_214215) do
+  create_table "covid_stats", charset: "utf8mb4", collation: "utf8mb4_0900_ai_ci", force: :cascade do |t|
+    t.string "country", null: false
+    t.string "country_code", null: false
+    t.string "continent", null: false
+    t.integer "population", null: false
+    t.string "indicator", null: false
+    t.integer "weekly_count", null: false
+    t.string "year_week", null: false
+    t.integer "rate_14_day", null: false
+    t.integer "cumulative_count", null: false
+    t.string "source", null: false
+    t.string "note"
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+  end
+
   create_table "users", charset: "utf8mb4", collation: "utf8mb4_0900_ai_ci", force: :cascade do |t|
     t.string "email", default: "", null: false
     t.string "encrypted_password", default: "", null: false
