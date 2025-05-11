@@ -31,6 +31,10 @@
   overflow: scroll;
 }
 
+.notice {
+  margin-bottom: 0;
+}
+
 .covid-img {
   -webkit-animation: spin 4s linear infinite;
   -moz-animation: spin 4s linear infinite;
@@ -96,7 +100,48 @@
   font-size: 10px;
   overflow: scroll;
   max-width: 800px;
+
   th {
     text-overflow: ellipsis;
+  }
+}
+
+tr.covid-stat-item {
+  cursor: pointer;
+
+  :hover {
+    background-color: #41474e;
+  }
+
+  .actions {
+    a {
+      font-size: 12px;
+    }
+  }
+}
+
+.devise-page-container {
+  display: flex;
+  flex-direction: row;
+  min-width: 100%;
+  align-items: center;
+  justify-content: center;
+}
+
+.devise-form-container {
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  h2 {
+    display: none;
+  }
+  form {
+    padding: 1em;
+  }
+
+  a {
+    padding: 0 1em;
   }
 }

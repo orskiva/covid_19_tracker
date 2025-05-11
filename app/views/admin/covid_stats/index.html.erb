@@ -9,14 +9,12 @@
       <th scope="col">#</th>
 
       <th scope="col">Country</th>
-      <th scope="col">Continent</th>
       <th scope="col">Population</th>
       <th scope="col">Indicator</th>
       <th scope="col">Weekly Count</th>
       <th scope="col">Year/Week</th>
       <th scope="col">14-Day Rate</th>
       <th scope="col">Cumulative Count</th>
-      <th scope="col">Source</th>
       <th scope="col">Note</th>
     </tr>
     </thead>
@@ -24,19 +22,20 @@
 
     <tbody>
     <% @stats.each do |stat| %>
-      <tr>
+      <tr class="covid-stat-item">
         <th scope="row"><%= stat.id %></th>
-
         <td><%= stat.country %></td>
-        <td><%= stat.continent %></td>
         <td><%= stat.population %></td>
         <td><%= stat.indicator %></td>
         <td><%= stat.weekly_count %></td>
         <td><%= stat.year_week %></td>
         <td><%= stat.rate_14_day %></td>
         <td><%= stat.cumulative_count %></td>
-        <td><%= stat.source %></td>
         <td><%= stat.note %></td>
+        <th scope="col" class="d-flex actions">
+          <%= link_to "Edit", edit_admin_covid_stat_path(stat), :class => 'btn btn-outline-success my-2 mr-2 my-sm-0'%>
+          <%= link_to "Delete", admin_covid_stat_path(stat), :class => 'btn btn-outline-danger my-2 mr-2 my-sm-0', data: { turbo_method: :delete } %>
+        </th>
       </tr>
     <% end %>
     </tbody>

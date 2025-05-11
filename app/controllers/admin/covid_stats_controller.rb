@@ -23,6 +23,28 @@ module Admin
       redirect_to :new_admin_covid_stat, flash: {alert: e.message}
     end
 
+    def edit
+      @stat = CovidStat.find(params[:id])
+    end
+
+
+    def update
+      @stat = CovidStat.find(params[:id])
+
+      if @stat.update(covid_stat_params)
+        redirect_to :admin_covid_stats, flash: {notice: 'Stat updated successfully'}
+      else
+        redirect_to edit_admin_covid_stat_path(@stat), flash: {alert: @stat.errors.full_messages[0]}
+      end
+    end
+
+    def destroy
+      @stat = CovidStat.find(params[:id])
+      @stat.destroy
+
+      redirect_to :admin_covid_stats, flash: {notice: 'Stat deleted successfully'}
+    end
+
     private
 
     def check_admin

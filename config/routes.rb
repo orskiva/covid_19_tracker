@@ -17,6 +17,6 @@ Rails.application.routes.draw do
   get "/" => "home#index", as: 'home'
 
   namespace :admin do
-    resources :covid_stats, only: [:index, :new, :create]
+    resources :covid_stats
   end
 end
