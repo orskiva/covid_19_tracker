@@ -36,25 +36,9 @@
     <p class="alert alert-danger"><%= alert %></p>
   <% end %>
 
+  <%= render partial: "partials/navbar" %>
   <%= yield %>
-
-
-  <footer class="mt-5">
-    <div class="footer">
-      <div class="row">
-        <ul>
-          <li><a href="#">HSE</a></li>
-          <li><a href="#">TUD</a></li>
-          <li><a href="#">Covid 19</a></li>
-          <li><a href="#">Eurovision</a></li>
-        </ul>
-      </div>
-
-      <div class="row">
-        Covid 19 Stats App Iva Oreskovic
-      </div>
-    </div>
-  </footer>
+  <%= render partial: "partials/footer" %>
 
   </body>
 </html>

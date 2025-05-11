@@ -1,29 +1,5 @@
 <div class="container full-width d-flex flex-column align-items-center">
-
-  <div class="banner-container d-flex justify-content-between p-2 w-100">
-    <div class="d-flex align-items-center">
-      <%= image_tag("covid-virus.png",  size: "50", class: 'covid-img mr-2')%>
-      <h1 class='py-2'>
-        Covid Stat Watch
-      </h1>
-    </div>
-
-
-    <div class="auth-actions d-flex flex-column justify-content-center">
-      <% if user_signed_in? %>
-        <%= button_to "Sign out", destroy_user_session_path, :method => 'delete' %>
-        <% if current_user.is_admin? %>
-          TOOD: Admin logo/text
-        <% end %>
-    <% else %>
-        <%= link_to 'Sign in', new_user_session_path, :class=> 'mb-2' %>
-        <%= link_to 'Create account', new_user_registration_path %>
-      <% end %>
-    </div>
-  </div>
-
-
   <div class="page-content-container">
-    <%= render partial: "partials/table", locals: { stats: @stats }  %>
+    unauth view
   </div>
 </div>
