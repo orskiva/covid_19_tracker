@@ -1,0 +1,9 @@
+
+<h3 class="mt-5">Last 10 Weeks in Ireland:</h3>
+<%= area_chart area_path, xtitle: "Week", ytitle: "Weekly count" %>
+
+<h3 class="mt-5">Countries with greatest biggest rates of increase!</h3>
+<%= pie_chart pie_path %>
+
+<h3 class="mt-5">Comparison of Countries Weekly Count:</h3>
+<%= line_chart lines_path, xtitle: "Week", ytitle: "Weekly count"  %>

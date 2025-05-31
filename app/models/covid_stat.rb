@@ -20,4 +20,8 @@ class CovidStat < ApplicationRecord
 
     self.year_week = "#{current_year}-#{current_week}"
   end
+
+  def self.last_10_weeks(country)
+    where(country: country).order(:year_week).last(10)
+  end
 end

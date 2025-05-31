@@ -66,4 +66,6 @@ gem "devise", "~> 4.9.4"
 gem 'dartsass-rails'
 gem 'will_paginate', '~> 4.0'
 gem 'country_select', '~> 8.0'
+gem "chartkick"
+
 

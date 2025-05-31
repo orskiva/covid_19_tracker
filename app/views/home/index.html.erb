@@ -1,5 +1,10 @@
 <div class="container full-width d-flex flex-column align-items-center">
   <div class="page-content-container">
-    unauth view
+    <% if current_user.blank? %>
+      <%= render partial: "partials/sign_in_cta" %>
+    <% else %>
+      <%= render partial: "partials/signed_in_cta" %>
+      <%= render partial: "partials/graphs" %>
+    <% end %>
   </div>
 </div>

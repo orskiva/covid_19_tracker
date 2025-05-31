@@ -15,6 +15,9 @@ Rails.application.routes.draw do
   #
 
   get "/" => "home#index", as: 'home'
+  get "/graphs/pie" => "graphs#pie", as: 'pie'
+  get "/graphs/area" => "graphs#area", as: 'area'
+  get "/graphs/lines" => "graphs#lines", as: 'lines'
 
   namespace :admin do
     resources :covid_stats

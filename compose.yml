@@ -1,0 +1,7 @@
+services:
+  web:
+    build: .
+    environment:
+      - abc123
+    ports:
+      - "3000:80"
