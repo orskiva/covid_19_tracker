@@ -2,7 +2,8 @@ class CovidStat < ApplicationRecord
   validates_presence_of :country, :country_code, :continent, :population, :indicator,
                         :weekly_count, :year_week, :rate_14_day, :cumulative_count, :source
 
-  before_validation :set_country, :set_year_week
+  before_validation :set_country, if: -> { country.blank?}
+  before_validation :set_year_week, if: -> { year_week.blank?}
 
   private
 
