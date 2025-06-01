@@ -8,6 +8,8 @@
 #     MovieGenre.find_or_create_by!(name: genre_name)
 #   end
 
+puts "Seeding database..."
+
 User.create!(
     email: 'colm@example.com',
     password: 'password1',
@@ -50,3 +52,4 @@ ActiveRecord::Base.transaction do
   end
 end
 puts "Created #{CovidStat.count} CovidStat records!"
+puts "Finished seeding database!"
